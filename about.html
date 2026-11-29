@@ -2,11 +2,13 @@
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A0A0A'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='900' text-anchor='middle' fill='%23D9FD50' font-family='Arial'%3EO%3C/text%3E%3C/svg%3E">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | Orion Fitness Studio</title>
+    <meta name="description" content="Orion Fitness Studio - premium gym and fitness studio in Shahpore, Surat.">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
@@ -39,7 +41,7 @@
     <nav class="fixed top-0 w-full z-50 transition-all duration-300 py-6" id="navbar">
         <div class="container mx-auto px-6 flex justify-between items-center">
             <a href="index.html" class="text-2xl font-heading font-black tracking-tighter flex items-center gap-2">
-                <span class="text-primary italic"> Orion Fitness </span>
+                <span class="text-primary italic">Orion Fitness</span>
                 <span class="font-light tracking-widest text-[10px] border-l border-white/20 pl-2 text-primary uppercase">Studio</span>
             </a>
             
@@ -55,6 +57,15 @@
                 <i data-lucide="menu"></i>
             </button>
         </div>
+        <div id="mobile-menu" class="hidden md:hidden glass mt-4 mx-6 p-6 flex-col gap-5 text-[11px] font-bold uppercase tracking-[0.2em]">
+            <a href="index.html" class="hover:text-primary">Home</a>
+            <a href="about.html" class="hover:text-primary">About</a>
+            <a href="classes.html" class="hover:text-primary">Classes</a>
+            <a href="trainers.html" class="hover:text-primary">Trainers</a>
+            <a href="schedule.html" class="hover:text-primary">Schedule</a>
+            <a href="membership.html" class="hover:text-primary">Pricing</a>
+            <a href="contact.html" class="text-primary">Join Now</a>
+        </div>
     </nav>
 
     <!-- Header Section -->
@@ -65,7 +76,7 @@
                 <span class="text-gradient">DNA</span>
             </h1>
             <p class="text-gray-400 max-w-2xl mx-auto leading-relaxed">
-                Founded by Maymuna Gandhi in Shahpore, Surat. OrionFitness Studio was built on a single principle: unapologetic excellence.
+                Founded by Maymuna Gandhi in Shahpore, Surat. Orion Fitness Studio was built on a single principle: unapologetic excellence.
             </p>
         </div>
     </section>
@@ -75,7 +86,7 @@
         <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
             <div class="relative">
                 <div class="absolute -top-10 -left-10 w-40 h-40 bg-primary/20 blur-[100px]"></div>
-                <img src="./assets/gym_interior.png" alt="Brand Story" class="rounded-sm border border-white/5 opacity-80">
+                <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=75&w=1400&auto=format&fit=crop" loading="lazy" alt="Brand Story" class="rounded-sm border border-white/5 opacity-80">
             </div>
             <div>
                 <h2 class="text-primary font-bold tracking-widest mb-6 uppercase text-[10px]">The Philosophy</h2>
@@ -84,7 +95,7 @@
                     We didn't just build another gym. We built a sanctuary for those who refuse to settle for average. Every piece of equipment, every coach, and every program is meticulously selected to optimize human performance.
                 </p>
                 <p class="text-gray-400 mb-10 leading-relaxed">
-                    At Orion-, we believe that physical transformation is the foundation for mental dominance. Our environment in Shahpore is designed to push you beyond your perceived limits.
+                    At Orion Fitness, we believe that physical transformation is the foundation for mental dominance. Our environment in Shahpore is designed to push you beyond your perceived limits.
                 </p>
                 <div class="grid grid-cols-2 gap-8">
                     <div>
@@ -106,23 +117,23 @@
             <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
                 <div class="col-span-1 md:col-span-1">
                     <a href="index.html" class="text-3xl font-heading font-black tracking-tighter flex items-center gap-2 mb-8">
-                        <span class="text-primary italic">Orion-</span>
+                        <span class="text-primary italic">Orion Fitness</span>
                         <span class="font-light tracking-widest text-[10px] border-l border-white/20 pl-2 text-primary uppercase">Studio</span>
                     </a>
                     <p class="text-gray-500 max-w-sm mb-8 leading-relaxed text-[11px] font-medium uppercase tracking-wider">
                         Redefining the standards of fitness in Surat. Owned by Maymuna Gandhi. Our mission is to forge a community of elite performers through science and luxury.
                     </p>
                     <div class="flex gap-5">
-                        <a href="#" class="w-11 h-11 glass flex items-center justify-center hover:bg-primary hover:text-dark transition-all rounded-full border border-white/10 hover:border-primary shadow-[0_0_15px_rgba(217,253,80,0.05)] hover:shadow-[0_0_25px_rgba(217,253,80,0.3)] group">
+                        <a href="https://www.instagram.com/" aria-label="instagram" target="_blank" rel="noopener noreferrer" class="w-11 h-11 glass flex items-center justify-center hover:bg-primary hover:text-dark transition-all rounded-full border border-white/10 hover:border-primary shadow-[0_0_15px_rgba(217,253,80,0.05)] hover:shadow-[0_0_25px_rgba(217,253,80,0.3)] group">
                             <i data-lucide="instagram" class="w-4 h-4 group-hover:scale-110 transition-transform"></i>
                         </a>
-                        <a href="#" class="w-11 h-11 glass flex items-center justify-center hover:bg-primary hover:text-dark transition-all rounded-full border border-white/10 hover:border-primary shadow-[0_0_15px_rgba(217,253,80,0.05)] hover:shadow-[0_0_25px_rgba(217,253,80,0.3)] group">
+                        <a href="https://www.youtube.com/" aria-label="youtube" target="_blank" rel="noopener noreferrer" class="w-11 h-11 glass flex items-center justify-center hover:bg-primary hover:text-dark transition-all rounded-full border border-white/10 hover:border-primary shadow-[0_0_15px_rgba(217,253,80,0.05)] hover:shadow-[0_0_25px_rgba(217,253,80,0.3)] group">
                             <i data-lucide="youtube" class="w-4 h-4 group-hover:scale-110 transition-transform"></i>
                         </a>
-                        <a href="#" class="w-11 h-11 glass flex items-center justify-center hover:bg-primary hover:text-dark transition-all rounded-full border border-white/10 hover:border-primary shadow-[0_0_15px_rgba(217,253,80,0.05)] hover:shadow-[0_0_25px_rgba(217,253,80,0.3)] group">
+                        <a href="https://x.com/" aria-label="twitter" target="_blank" rel="noopener noreferrer" class="w-11 h-11 glass flex items-center justify-center hover:bg-primary hover:text-dark transition-all rounded-full border border-white/10 hover:border-primary shadow-[0_0_15px_rgba(217,253,80,0.05)] hover:shadow-[0_0_25px_rgba(217,253,80,0.3)] group">
                             <i data-lucide="twitter" class="w-4 h-4 group-hover:scale-110 transition-transform"></i>
                         </a>
-                        <a href="#" class="w-11 h-11 glass flex items-center justify-center hover:bg-primary hover:text-dark transition-all rounded-full border border-white/10 hover:border-primary shadow-[0_0_15px_rgba(217,253,80,0.05)] hover:shadow-[0_0_25px_rgba(217,253,80,0.3)] group">
+                        <a href="contact.html" aria-label="message-circle" class="w-11 h-11 glass flex items-center justify-center hover:bg-primary hover:text-dark transition-all rounded-full border border-white/10 hover:border-primary shadow-[0_0_15px_rgba(217,253,80,0.05)] hover:shadow-[0_0_25px_rgba(217,253,80,0.3)] group">
                             <i data-lucide="message-circle" class="w-4 h-4 group-hover:scale-110 transition-transform"></i>
                         </a>
                     </div>
@@ -144,7 +155,7 @@
                     <h5 class="text-[10px] font-black mb-8 uppercase tracking-[0.4em] text-primary">Staff & CRM</h5>
                     <ul class="space-y-4 text-gray-500 font-bold text-[10px] uppercase tracking-widest">
                         <li><a href="crm-login.html" class="hover:text-white transition-colors">Staff Portal</a></li>
-                        <li><a href="crm-dashboard.html" class="hover:text-white transition-colors">CRM Login</a></li>
+                        <li><a href="crm-dashboard.html" class="hover:text-white transition-colors">CRM Dashboard</a></li>
                         <li><a href="#" class="hover:text-white transition-colors opacity-30 cursor-not-allowed">Admin Panel</a></li>
                     </ul>
                 </div>
@@ -153,17 +164,17 @@
                     <h5 class="text-[10px] font-black mb-8 uppercase tracking-[0.4em] text-primary">Connect</h5>
                     <ul class="space-y-4 text-gray-500 font-bold text-[10px] uppercase tracking-widest">
                         <li class="flex items-center gap-3"><i data-lucide="map-pin" class="w-4 h-4 text-primary"></i> Surat, Gujarat</li>
-                        <li class="flex items-center gap-3"><i data-lucide="phone" class="w-4 h-4 text-primary"></i> +91 (SURAT) SILVER</li>
-                        <li class="flex items-center gap-3"><i data-lucide="mail" class="w-4 h-4 text-primary"></i> hello@ Orion-Fitness.fit</li>
+                        <li class="flex items-center gap-3"><i data-lucide="phone" class="w-4 h-4 text-primary"></i> +91 00000 00000</li>
+                        <li class="flex items-center gap-3"><i data-lucide="mail" class="w-4 h-4 text-primary"></i> hello@orionfitness.fit</li>
                     </ul>
                 </div>
             </div>
             
             <div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[9px] uppercase tracking-[0.4em] text-gray-600">
-                <p>&copy; 2026 OrionFitness Studio. Owned by Maymuna Gandhi.</p>
+                <p>&copy; 2026 Orion Fitness Studio. Owned by Maymuna Gandhi.</p>
                 <div class="flex gap-10">
-                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
-                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-white transition-colors">Terms of Service</a>
                 </div>
             </div>
         </div>
@@ -185,5 +196,9 @@
             }
         });
     </script>
+<script>
+    (function(){var b=document.getElementById('menu-btn'),m=document.getElementById('mobile-menu');
+    if(b&&m){b.setAttribute('aria-label','Toggle menu');b.addEventListener('click',function(){m.classList.toggle('hidden');m.classList.toggle('flex');});}})();
+</script>
 </body>
 </html>
